@@ -1,6 +1,6 @@
 package com.gtnewhorizon.gtnhmixins.builders;
 
-import net.minecraftforge.fml.common.versioning.ComparableVersion;
+import io.github.legacymoddingmc.unimixins.common.abstraction.ComparableVersion;
 import org.objectweb.asm.tree.AnnotationNode;
 import org.objectweb.asm.tree.ClassNode;
 
