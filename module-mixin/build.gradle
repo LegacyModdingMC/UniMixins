@@ -192,6 +192,8 @@ flavors.each {
 				'Can-Retransform-Classes': true,
 				'Implementation-Version': mixinVersion
 			)
+			// Mixin detects the ASM version using this
+			attributes('Implementation-Version': asmVersion, 'org/spongepowered/asm/lib/')
 		}
 	}
 

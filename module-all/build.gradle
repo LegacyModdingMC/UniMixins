@@ -153,6 +153,7 @@ tasks.withType(ShadowJar) {
 				'Can-Redefine-Classes': true,
 				'Can-Retransform-Classes': true,
 			)
+			attributes('Implementation-Version': project(':module-mixin').asmVersion, 'org/spongepowered/asm/lib/')
 		}
 
 		doFirst {
